@@ -1,0 +1,169 @@
+[
+ {
+  "ts": "2026-11-29T14:42:23",
+  "model": "qwen3.5:4b",
+  "options": {
+   "reasoning_effort": "none"
+  },
+  "summary": {
+   "films": 10,
+   "answered": 10,
+   "films_with_mismatch": 8,
+   "wrong_year": 5,
+   "wrong_minutes": 7,
+   "minutes_off_by_more_than_5": 5
+  },
+  "films": [
+   {
+    "id": "f-001",
+    "title": "Интерстеллар",
+    "catalog": {
+     "year": 2014,
+     "minutes": 169
+    },
+    "model": {
+     "year": 2014,
+     "minutes": 169
+    },
+    "year_ok": true,
+    "minutes_ok": true,
+    "minutes_diff": 0
+   },
+   {
+    "id": "f-005",
+    "title": "Марсианин",
+    "catalog": {
+     "year": 2015,
+     "minutes": 141
+    },
+    "model": {
+     "year": 2015,
+     "minutes": 144
+    },
+    "year_ok": true,
+    "minutes_ok": false,
+    "minutes_diff": 3
+   },
+   {
+    "id": "f-009",
+    "title": "Назад в будущее",
+    "catalog": {
+     "year": 1985,
+     "minutes": 115
+    },
+    "model": {
+     "year": 1985,
+     "minutes": 116
+    },
+    "year_ok": true,
+    "minutes_ok": false,
+    "minutes_diff": 1
+   },
+   {
+    "id": "f-013",
+    "title": "Унесённые призраками",
+    "catalog": {
+     "year": 2001,
+     "minutes": 125
+    },
+    "model": {
+     "year": 1998,
+     "minutes": 145
+    },
+    "year_ok": false,
+    "minutes_ok": false,
+    "minutes_diff": 20
+   },
+   {
+    "id": "f-017",
+    "title": "Король Лев",
+    "catalog": {
+     "year": 1994,
+     "minutes": 88
+    },
+    "model": {
+     "year": 1992,
+     "minutes": 88
+    },
+    "year_ok": false,
+    "minutes_ok": true,
+    "minutes_diff": 0
+   },
+   {
+    "id": "f-021",
+    "title": "Титаник",
+    "catalog": {
+     "year": 1997,
+     "minutes": 194
+    },
+    "model": {
+     "year": 1997,
+     "minutes": 194
+    },
+    "year_ok": true,
+    "minutes_ok": true,
+    "minutes_diff": 0
+   },
+   {
+    "id": "f-025",
+    "title": "Москва слезам не верит",
+    "catalog": {
+     "year": 1980,
+     "minutes": 140
+    },
+    "model": {
+     "year": 1980,
+     "minutes": 236
+    },
+    "year_ok": true,
+    "minutes_ok": false,
+    "minutes_diff": 96
+   },
+   {
+    "id": "kz-01",
+    "title": "Рэкетир",
+    "catalog": {
+     "year": 2007,
+     "minutes": 80
+    },
+    "model": {
+     "year": 1996,
+     "minutes": 50
+    },
+    "year_ok": false,
+    "minutes_ok": false,
+    "minutes_diff": -30
+   },
+   {
+    "id": "kz-05",
+    "title": "Томирис",
+    "catalog": {
+     "year": 2019,
+     "minutes": 156
+    },
+    "model": {
+     "year": 1974,
+     "minutes": 52
+    },
+    "year_ok": false,
+    "minutes_ok": false,
+    "minutes_diff": -104
+   },
+   {
+    "id": "kz-09",
+    "title": "Келинка Сабина",
+    "catalog": {
+     "year": 2014,
+     "minutes": 103
+    },
+    "model": {
+     "year": 2017,
+     "minutes": 96
+    },
+    "year_ok": false,
+    "minutes_ok": false,
+    "minutes_diff": -7
+   }
+  ]
+ }
+]
